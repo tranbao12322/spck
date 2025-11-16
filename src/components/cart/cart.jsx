@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-import './Cart.css';
+import './cart.css';
 
 const cleanPrice = (priceString) => {
   return parseFloat(priceString.replace(/[^\d]/g, '')) || 0;
